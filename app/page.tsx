@@ -7,7 +7,7 @@ export default function Page() {
         Tristan Raymond
       </h1>
       <p className="mb-4">
-        {`I'm a computer science student at John Abbott College. My interests are video games and helping people. My skills are problem solving and rapid learning.`}
+        {`I'm a computer science student at John Abbott College. My interests are video games and helping people. My skills are problem solving and rapid learning. I've also done some library volunteer work for Cité-des-Jeunes high school.`}
       </p>
     </section>
   )

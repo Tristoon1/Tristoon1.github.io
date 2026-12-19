@@ -4,14 +4,19 @@ import { formatDate, getBlogPosts } from 'app/blog/utils'
 export function BlogPosts() {
   let allProjects = [
     {
-      "Name": "Protato",
+      "Name": "Protato - Video Game",
       "URL": "https://github.com/JAC-CS-Game-Programming-F25/project-tristan",
       "Date": "2025-12-14"
     },
     {
-      "Name": "PokeBrawl",
+      "Name": "PokeBrawl - Video Game",
       "URL": "https://github.com/Tristoon1/FinalProject-WEB",
       "Date": "2024-12-24"
+    },
+    {
+      "Name": "HomeBudget - Helpful App",
+      "URL": "https://github.com/Tristoon1/HomeBudget-AOT-Team",
+      "Date": "2025-05-22"
     }
   ]
 
