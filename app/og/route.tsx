@@ -3,7 +3,7 @@ import { ImageResponse } from 'next/og'
 export const dynamic = "force-static";
 
 export function GET() {
-  const title = 'Next.js Portfolio Starter'
+  const title = 'Portfolio'
 
   return new ImageResponse(
     (
