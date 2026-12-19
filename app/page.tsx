@@ -9,9 +9,6 @@ export default function Page() {
       <p className="mb-4">
         {`I'm a computer science student at John Abbott College. My interests are video games and helping people. My skills are problem solving and rapid learning.`}
       </p>
-      <div className="my-8">
-        <BlogPosts />
-      </div>
     </section>
   )
 }
